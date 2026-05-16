@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+  <title>Rudenim Content Hub</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+  <!-- LOADER -->
+  <div class="loader">
+
+    <div class="spinner"></div>
+
+  </div>
+
+  <!-- BACKGROUND EFFECT -->
+  <div class="blur blur1"></div>
+  <div class="blur blur2"></div>
+
+  <div class="floating floating1"></div>
+  <div class="floating floating2"></div>
+  <div class="floating floating3"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+
+    <div class="logo">
+
+      <i class="fa-solid fa-layer-group"></i>
+
+      <span>Rudenim Content Hub</span>
+
+    </div>
+
+    <ul class="nav-links">
+
+      <li>
+        <a href="#">
+          Home
+        </a>
+      </li>
+
+      <li>
+        <a href="#bankide">
+          Bank Ide
+        </a>
+      </li>
+
+      <li>
+        <a href="#panduan">
+          Panduan
+        </a>
+      </li>
+
+      <li>
+        <a href="#tim">
+          Tim
+        </a>
+      </li>
+
+    </ul>
+
+    <button id="themeToggle"
+      class="theme-btn">
+
+      <i class="fa-solid fa-moon"></i>
+
+    </button>
+
+  </nav>
+
+  <!-- HERO -->
+<section class="hero">
+
+  <!-- SLIDER FOTO -->
+  <div class="hero-slider">
+
+    <img
+      src="images/foto1.jpg"
+      class="hero-slide active"
+    >
+
+    <img
+      src="images/foto2.jpg"
+      class="hero-slide"
+    >
+
+    <img
+      src="images/foto3.jpg"
+      class="hero-slide"
+    >
+
+  </div>
+
+  <!-- OVERLAY -->
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content" data-aos="fade-up">
+
+      <h1>
+        Bank Ide & Referensi Konten Kehumasan
+      </h1>
+
+      <p>
+        Platform internal untuk menyimpan,
+        mencari, dan mengelola ide konten digital
+        Rumah Detensi Imigrasi Pontianak.
+      </p>
+
+      <button
+        onclick="document.getElementById('bankide').scrollIntoView({behavior:'smooth'})">
+
+        Jelajahi Bank Ide
+
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- INFO -->
+  <section class="info-section"
+    id="panduan">
+
+    <div class="info-title"
+      data-aos="fade-up">
+
+      <h2>
+        Portal Bank Ide Konten
+      </h2>
+
+      <p>
+        Mempermudah penyimpanan ide,
+        caption, referensi desain,
+        dan dokumentasi konten digital.
+      </p>
+
+    </div>
+
+    <div class="info-cards">
+
+      <div class="info-card"
+        data-aos="zoom-in">
+
+        <i class="fa-solid fa-lightbulb"></i>
+
+        <h3>
+          Bank Ide
+        </h3>
+
+        <p>
+          Kumpulan ide konten dan caption
+          untuk media sosial kehumasan.
+        </p>
+
+      </div>
+
+      <div class="info-card"
+        data-aos="zoom-in"
+        data-aos-delay="200">
+
+        <i class="fa-solid fa-folder-open"></i>
+
+        <h3>
+          Referensi
+        </h3>
+
+        <p>
+          Penyimpanan dokumentasi
+          dan referensi desain konten digital.
+        </p>
+
+      </div>
+
+      <div class="info-card"
+        data-aos="zoom-in"
+        data-aos-delay="400">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <h3>
+          Pencarian Cepat
+        </h3>
+
+        <p>
+          Mempermudah pencarian ide konten
+          berdasarkan kategori dan platform.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- BANK IDE -->
+  <section class="bank-ide"
+    id="bankide">
+
+    <div class="bank-title"
+      data-aos="fade-up">
+
+      <h2>
+        Bank Ide Konten
+      </h2>
+
+      <p>
+        Kumpulan ide konten digital kehumasan
+        yang tersusun secara terorganisir.
+      </p>
+
+    </div>
+
+    <!-- SEARCH -->
+    <div class="search-box">
+
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Cari ide konten...">
+
+    </div>
+
+    <!-- FILTER -->
+    <div class="filter-box">
+
+      <button
+        class="filter-btn active"
+        data-category="all">
+
+        Semua
+
+      </button>
+
+      <button
+        class="filter-btn"
+        data-category="Pelayanan Publik">
+
+        Pelayanan
+
+      </button>
+
+      <button
+        class="filter-btn"
+        data-category="Edukasi">
+
+        Edukasi
+
+      </button>
+
+      <button
+        class="filter-btn"
+        data-category="Dokumentasi">
+
+        Dokumentasi
+
+      </button>
+
+    </div>
+
+    <!-- CONTENT -->
+    <div class="bank-container"
+      id="contentContainer">
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer"
+    id="tim">
+
+    <h3>
+      Rudenim Content Hub
+    </h3>
+
+    <p>
+      Bank Ide & Referensi Konten Kehumasan
+    </p>
+
+    <span>
+      Developed by Alexander Agun Saputro 
+      Peserta Magang Tim Humas Rudenim Pontianak
+    </span>
+
+  </footer>
+
+  <!-- MODAL DETAIL -->
+  <div id="modal"
+    class="modal">
+
+    <div class="modal-content">
+
+      <!-- CLOSE -->
+      <span id="closeBtn"
+        class="close-btn">
+
+        &times;
+
+      </span>
+
+      <!-- CATEGORY -->
+      <span id="modalCategory"
+        class="modal-category">
+
+        Kategori
+
+      </span>
+
+      <!-- TITLE -->
+      <h2 id="modalTitle">
+
+        Judul
+
+      </h2>
+
+      <!-- DESCRIPTION -->
+      <div class="modal-scroll">
+
+        <p id="modalDescription">
+
+          Deskripsi
+
+        </p>
+
+      </div>
+
+      <!-- BUTTON -->
+      <div class="modal-actions">
+
+        <button id="copyBtn"
+          class="modal-button">
+
+          <i class="fa-solid fa-copy"></i>
+          Salin Teks
+
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- SCRIPT -->
+  <script src="script.js"></script>
+
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <script>
+
+    AOS.init({
+
+      duration: 1000,
+      once: true
+
+    });
+
+  </script>
+
+</body>
+
+</html>
